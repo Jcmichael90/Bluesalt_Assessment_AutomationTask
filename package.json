@@ -13,6 +13,12 @@
     "playwright-webkit": "latest"
   },
   "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/e2e/[filepath]/**/*.{js,mjs,ts,tsx}",
+      "cypress/e2e/[filepath].{js,mjs,ts,tsx}",
+      "cypress/e2e/tests/**/*.{js,mjs,ts,tsx}",
+      "cypress/support/step_definitions/**/*.{js,mjs,ts,tsx}"
+    ],
     "json": {
       "enabled": true,
       "output": "reports/json/results.json"

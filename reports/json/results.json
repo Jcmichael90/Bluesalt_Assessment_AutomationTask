@@ -4,6 +4,262 @@
     "elements": [
       {
         "description": "",
+        "id": "alerts;alert,-confirm-and-prompt-buttons-are-displayed",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Alert, Confirm and Prompt buttons are displayed",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the Alerts page",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4762000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the Alert button should be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 115000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the Confirm button should be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 68000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the Prompt button should be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click the Alert button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 335000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the alert dialog should be accepted",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I accept the confirm dialog",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I click the Confirm button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 265000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the Confirm button should still be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I dismiss the confirm dialog",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click the Confirm button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 279000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the Confirm button should still be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I respond to the prompt with \"MyCustomResponse\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 66000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I click the Prompt button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 200000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "the Prompt button should still be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I cancel the prompt dialog",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 134000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I click the Prompt button",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 226000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "the Prompt button should still be visible",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48000000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "alerts",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Alerts",
+    "tags": [],
+    "uri": "cypress\\e2e\\alerts.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
         "id": "client-side-delay;trigger-button-is-visible-before-clicking",
         "keyword": "Scenario",
         "line": 3,
@@ -19,7 +275,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3133000000
+              "duration": 1768000000
             }
           },
           {
@@ -32,7 +288,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 89000000
+              "duration": 81000000
             }
           },
           {
@@ -45,7 +301,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 73000000
+              "duration": 65000000
             }
           }
         ],
@@ -69,7 +325,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 602000000
+              "duration": 574000000
             }
           },
           {
@@ -82,7 +338,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 179000000
+              "duration": 224000000
             }
           },
           {
@@ -95,7 +351,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 14933000000
+              "duration": 14969000000
             }
           }
         ],
@@ -130,7 +386,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1326000000
+              "duration": 1194000000
             }
           },
           {
@@ -143,7 +399,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 74000000
+              "duration": 53000000
             }
           },
           {
@@ -156,7 +412,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 146000000
+              "duration": 82000000
             }
           },
           {
@@ -169,7 +425,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 75000000
+              "duration": 48000000
             }
           },
           {
@@ -182,7 +438,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 249000000
+              "duration": 50000000
             }
           },
           {
@@ -195,7 +451,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 69000000
+              "duration": 42000000
             }
           },
           {
@@ -208,7 +464,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 79000000
+              "duration": 98000000
             }
           }
         ],
@@ -243,7 +499,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2106000000
+              "duration": 1217000000
             }
           },
           {
@@ -256,7 +512,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 119000000
+              "duration": 68000000
             }
           },
           {
@@ -269,7 +525,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 82000000
+              "duration": 55000000
             }
           },
           {
@@ -282,7 +538,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 173000000
+              "duration": 55000000
             }
           }
         ],
@@ -306,7 +562,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2256000000
+              "duration": 918000000
             }
           },
           {
@@ -319,7 +575,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 148000000
+              "duration": 56000000
             }
           },
           {
@@ -332,7 +588,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 72000000
+              "duration": 30000000
             }
           }
         ],
@@ -367,7 +623,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1521000000
+              "duration": 767000000
             }
           },
           {
@@ -380,7 +636,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 134000000
+              "duration": 60000000
             }
           },
           {
@@ -393,7 +649,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 67000000
+              "duration": 41000000
             }
           },
           {
@@ -406,7 +662,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 93000000
+              "duration": 44000000
             }
           }
         ],
@@ -430,7 +686,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 820000000
+              "duration": 563000000
             }
           },
           {
@@ -443,7 +699,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 657000000
+              "duration": 644000000
             }
           },
           {
@@ -456,7 +712,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 331000000
+              "duration": 115000000
             }
           },
           {
@@ -469,7 +725,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 109000000
+              "duration": 26000000
             }
           },
           {
@@ -482,7 +738,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 55000000
+              "duration": 27000000
             }
           }
         ],
@@ -506,7 +762,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 840000000
+              "duration": 537000000
             }
           },
           {
@@ -519,7 +775,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 794000000
+              "duration": 781000000
             }
           },
           {
@@ -532,7 +788,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 130000000
+              "duration": 107000000
             }
           },
           {
@@ -545,7 +801,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 38000000
+              "duration": 18000000
             }
           }
         ],
@@ -569,7 +825,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 967000000
+              "duration": 504000000
             }
           },
           {
@@ -582,7 +838,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 587000000
+              "duration": 591000000
             }
           },
           {
@@ -595,7 +851,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 110000000
+              "duration": 109000000
             }
           },
           {
@@ -608,7 +864,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 56000000
+              "duration": 30000000
             }
           },
           {
@@ -621,7 +877,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 124000000
+              "duration": 103000000
             }
           },
           {
@@ -634,7 +890,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 58000000
+              "duration": 20000000
             }
           },
           {
@@ -647,7 +903,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 37000000
+              "duration": 19000000
             }
           }
         ],
@@ -682,7 +938,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1625000000
+              "duration": 1066000000
             }
           },
           {
@@ -695,7 +951,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 50000000
+              "duration": 49000000
             }
           },
           {
@@ -708,7 +964,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 46000000
+              "duration": 42000000
             }
           },
           {
@@ -721,7 +977,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 53000000
+              "duration": 34000000
             }
           }
         ],
@@ -745,7 +1001,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1397000000
+              "duration": 513000000
             }
           },
           {
@@ -758,7 +1014,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 40000000
+              "duration": 24000000
             }
           },
           {
@@ -771,7 +1027,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 215000000
+              "duration": 132000000
             }
           },
           {
@@ -784,7 +1040,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 45000000
+              "duration": 25000000
             }
           },
           {
@@ -797,7 +1053,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 47000000
+              "duration": 38000000
             }
           }
         ],
@@ -821,7 +1077,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 766000000
+              "duration": 523000000
             }
           },
           {
@@ -834,7 +1090,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 119000000
+              "duration": 106000000
             }
           },
           {
@@ -847,7 +1103,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 56000000
+              "duration": 33000000
             }
           },
           {
@@ -860,7 +1116,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 131000000
+              "duration": 96000000
             }
           },
           {
@@ -873,7 +1129,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 58000000
+              "duration": 27000000
             }
           }
         ],
@@ -897,7 +1153,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 874000000
+              "duration": 492000000
             }
           },
           {
@@ -910,7 +1166,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 266000000
+              "duration": 119000000
             }
           },
           {
@@ -923,7 +1179,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 161000000
+              "duration": 135000000
             }
           },
           {
@@ -936,7 +1192,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 53000000
+              "duration": 21000000
             }
           }
         ],
@@ -950,261 +1206,5 @@
     "name": "Shadow DOM GUID Generator",
     "tags": [],
     "uri": "cypress\\e2e\\shadowDom.feature"
-  },
-  {
-    "description": "",
-    "elements": [
-      {
-        "description": "",
-        "id": "alerts;alert,-confirm-and-prompt-buttons-are-displayed",
-        "keyword": "Scenario",
-        "line": 3,
-        "name": "Alert, Confirm and Prompt buttons are displayed",
-        "steps": [
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 5,
-            "name": "I navigate to the Alerts page",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1509000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 6,
-            "name": "the Alert button should be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 91000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "the Confirm button should be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 185000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 8,
-            "name": "the Prompt button should be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 77000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "I click the Alert button",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 244000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 10,
-            "name": "the alert dialog should be accepted",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 124000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 11,
-            "name": "I accept the confirm dialog",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 118000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 12,
-            "name": "I click the Confirm button",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 188000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 13,
-            "name": "the Confirm button should still be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 141000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "I dismiss the confirm dialog",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 58000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 15,
-            "name": "I click the Confirm button",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 248000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 16,
-            "name": "the Confirm button should still be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 178000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "I respond to the prompt with \"MyCustomResponse\"",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 67000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 18,
-            "name": "I click the Prompt button",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 277000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 19,
-            "name": "the Prompt button should still be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 41000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 20,
-            "name": "I cancel the prompt dialog",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 100000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 21,
-            "name": "I click the Prompt button",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 607000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 22,
-            "name": "the Prompt button should still be visible",
-            "match": {
-              "location": "not available:0"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 500000000
-            }
-          }
-        ],
-        "tags": [],
-        "type": "scenario"
-      }
-    ],
-    "id": "alerts",
-    "line": 1,
-    "keyword": "Feature",
-    "name": "Alerts",
-    "tags": [],
-    "uri": "cypress\\e2e\\tests.feature"
   }
 ]

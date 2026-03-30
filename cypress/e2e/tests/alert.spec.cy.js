@@ -47,13 +47,13 @@ Then('the Confirm button should still be visible', () => {
 
 When('I respond to the prompt with {string}', (response) => {
   cy.window().then((win) => {
-    cy.stub(win, 'prompt').returns(response);
+    win.prompt = () => response;
   });
 });
 
 When('I cancel the prompt dialog', () => {
   cy.window().then((win) => {
-    cy.stub(win, 'prompt').returns(null);
+    win.prompt = () => null;
   });
 });
 
